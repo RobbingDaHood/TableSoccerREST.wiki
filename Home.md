@@ -1,0 +1,1 @@
+/api when the server is up, will show the documentation for ther rest interface. 
