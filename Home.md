@@ -1,5 +1,5 @@
 /api when the server is up, will show the documentation for ther rest interface. 
 
-Currently we are experimenting with how to easy setup the server. 
+You need the database described in: https://github.com/tarcom/NykreditBF/wiki 
 
-No matter what then you need the database described in: https://github.com/tarcom/NykreditBF/wiki 
+You just need to have JDK8 installed and then run the .bat file at the root of this project. 
